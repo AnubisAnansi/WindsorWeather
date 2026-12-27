@@ -3285,60 +3285,75 @@
         "temp_min": 4.5,
         "temp_avg": 7.8,
         "weathercode": 3
+      },
+      "actual": {
+        "temp_max": 10.9,
+        "temp_min": 4.1,
+        "temp_avg": 7.5,
+        "weathercode": 3
       }
     },
     "2026-12-28": {
       "forecast": {
-        "made_on": "2026-12-26",
-        "temp_max": 10.5,
-        "temp_min": 7.4,
-        "temp_avg": 8.9,
+        "made_on": "2026-12-27",
+        "temp_max": 10.1,
+        "temp_min": 4.6,
+        "temp_avg": 7.3,
         "weathercode": 3
       }
     },
     "2026-12-29": {
       "forecast": {
-        "made_on": "2026-12-26",
-        "temp_max": 10.2,
-        "temp_min": 6.8,
-        "temp_avg": 8.5,
-        "weathercode": 51
+        "made_on": "2026-12-27",
+        "temp_max": 11.1,
+        "temp_min": 4.6,
+        "temp_avg": 7.8,
+        "weathercode": 3
       }
     },
     "2026-12-30": {
       "forecast": {
-        "made_on": "2026-12-26",
-        "temp_max": 10.1,
-        "temp_min": 4.5,
-        "temp_avg": 7.3,
-        "weathercode": 63
+        "made_on": "2026-12-27",
+        "temp_max": 10.4,
+        "temp_min": 5.3,
+        "temp_avg": 7.8,
+        "weathercode": 61
       }
     },
     "2026-12-31": {
       "forecast": {
-        "made_on": "2026-12-26",
-        "temp_max": 7.3,
-        "temp_min": 3.8,
-        "temp_avg": 5.5,
-        "weathercode": 51
+        "made_on": "2026-12-27",
+        "temp_max": 5.6,
+        "temp_min": 2.7,
+        "temp_avg": 4.2,
+        "weathercode": 3
       }
     },
     "2027-01-01": {
       "forecast": {
-        "made_on": "2026-12-26",
-        "temp_max": 6.0,
-        "temp_min": 3.0,
-        "temp_avg": 4.5,
-        "weathercode": 3
+        "made_on": "2026-12-27",
+        "temp_max": 5.1,
+        "temp_min": 1.9,
+        "temp_avg": 3.5,
+        "weathercode": 61
       }
     },
     "2027-01-02": {
       "forecast": {
-        "made_on": "2026-12-26",
-        "temp_max": 9.9,
-        "temp_min": 3.2,
-        "temp_avg": 6.6,
-        "weathercode": 53
+        "made_on": "2026-12-27",
+        "temp_max": 2.8,
+        "temp_min": -0.8,
+        "temp_avg": 1.0,
+        "weathercode": 3
+      }
+    },
+    "2027-01-03": {
+      "forecast": {
+        "made_on": "2026-12-27",
+        "temp_max": 3.4,
+        "temp_min": -2.1,
+        "temp_avg": 0.6,
+        "weathercode": 0
       }
     }
   },
